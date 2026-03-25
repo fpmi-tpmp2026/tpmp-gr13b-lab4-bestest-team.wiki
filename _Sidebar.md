@@ -1,5 +1,9 @@
 # <a href="https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-bestest-team/wiki">Home</a>
-## [Main project diagrams](https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-bestest-team/wiki/Main-project-diagrams)
+## [Main project](https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-bestest-team/wiki/Repository)
+- [Main project diagrams](https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-bestest-team/wiki/Main-project-diagrams)
+- [Functional requirements](https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-bestest-team/wiki/Requirements)
+- [Extra requirements](https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-bestest-team/wiki/Extra-requirements)
+- [Glossary](https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-bestest-team/wiki/Glossary)
 
 ## <a href="https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-bestest-team/wiki/Ilia-Makarov-A.-Task-1">Ilia Makarov Task1</a>
 - <a href="https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-bestest-team/wiki/Use-cases">Use Cases</a>
