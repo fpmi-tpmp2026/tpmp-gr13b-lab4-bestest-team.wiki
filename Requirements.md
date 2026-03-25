@@ -14,3 +14,6 @@ Lists the functional requirements for running the program
 
 - Requires `C++` of at least version `17` to both run the code and interact with the sqlite3.h library.
 
+## Interaction
+Interaction with the app is done through any `console` capable of executing apps, with text input serving as the main way to control it. Each input is submitted with the `Enter` key in the console.
+
