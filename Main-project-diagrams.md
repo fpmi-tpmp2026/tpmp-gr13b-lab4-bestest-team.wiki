@@ -37,4 +37,8 @@ Description: Illustrates the relationships and structure of different components
 
 Description: Describes the process of the final usage of the program by users as well as the automated testing.
 
+## 7. Database diagram:
+<img alt="image" src="https://github.com/user-attachments/assets/5ccf253b-4a14-4dd5-894e-8f79bc6f64f4" />
+
+Description: The database structure that is used by this program. Includes 7 tables responsible for: holding bonuses info, crew info, individual user info, trip results, trips, trawler info, trawlers.
 
