@@ -15,14 +15,14 @@ Lists the functional requirements for running the program
 - Requires `C++` of at least version `17` to both run the code and interact with the sqlite3.h library.
 
 ## Interaction
-Interaction with the app is done through any `console` capable of executing apps, with text input serving as the main way to control it. Each input is submitted with the `Enter` key in the console.
+- Interaction with the app is done through any `console` capable of executing apps, with text input serving as the main way to control it. Each input is submitted with the `Enter` key in the console.
 
-All users must `authenticate` before using the database.
+- All users must `authenticate` before using the database.
 
-The database cannot be used by multiple users simultaneously, all changes to the database must be saved immediately after work is done.
+- The database cannot be used by multiple users simultaneously, all changes to the database must be saved immediately after work is done.
 
-The system must establish a connection to the database on startup, otherwise it will not function.
+- The system must establish a connection to the database on startup, otherwise it will not function.
 
-All errors are handled with error messages and immediate program exit.
+- All errors are handled with error messages and immediate program exit.
 
 
