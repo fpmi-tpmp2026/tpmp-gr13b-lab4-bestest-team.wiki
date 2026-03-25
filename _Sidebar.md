@@ -8,3 +8,10 @@
 - <a href="https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-bestest-team/wiki/Sequence-%E2%80%90-login">Sequence - login</a>
 - <a href="https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-bestest-team/wiki/Sequence-%E2%80%90-normal">Sequence - normal</a>
 - <a href="https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-bestest-team/wiki/Components">Components</a>
+
+## <a href="https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-bestest-team/wiki/Home-%D0%92%D0%B0%D0%B4%D0%B8%D0%BC,-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-1">Vadim Hursevich Task 1"</a>
+1.  [[Диаграмма вариантов использования]]
+2.  [[Диаграммы деятельности]]
+3.  [[Диаграмма классов]]
+4.  [[Диаграмма последовательности]]
+5.  [[Диаграмма компонентов]]
