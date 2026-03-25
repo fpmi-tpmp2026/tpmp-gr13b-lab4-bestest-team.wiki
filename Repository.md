@@ -1,0 +1,1 @@
+# Repository for the actual code of project lab 4: ["Fishing flotilla management system"](https://github.com/iliaamakarov/tpmp-lab4-code-publication/blob/main)
